@@ -1,6 +1,6 @@
-<br>  🥂 Currently on smn really cool I think </br>
-<br>  📰 DevOPS / Cloud / Linux / Networking </br>
-<br>  💌 For connection or collab: </br>
+<br>  Currently on smn really cool I think </br>
+<br>  DevOPS / Cloud / Linux / Networking </br>
+<br>  For connection or collab: </br>
 
 - Discord: zwbu
 - Email: plocord@duck.com
